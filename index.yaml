@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  java-ms:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-10-27T10:34:03.7346544+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 79c52f8721c9d4d1c716c6aabf09e9b47da893cb3cac4a716a210a2e86b27aa2
+    name: java-ms
+    type: application
+    urls:
+    - https://github.com/krishc145/helm-new-student.git/java-ms-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-10-27T10:34:03.7335755+05:30"
